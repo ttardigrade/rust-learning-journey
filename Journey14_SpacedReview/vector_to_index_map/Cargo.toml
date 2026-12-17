@@ -1,0 +1,6 @@
+[package]
+name = "vector_to_index_map"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
