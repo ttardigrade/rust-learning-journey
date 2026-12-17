@@ -1,0 +1,6 @@
+[package]
+name = "clone_filter_update"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
